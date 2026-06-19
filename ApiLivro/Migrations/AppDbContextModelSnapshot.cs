@@ -31,14 +31,18 @@ namespace ApiLivro.Migrations
                     b.Property<int>("AnoPublicacao")
                         .HasColumnType("int");
 
+                    b.Property<string>("Autor")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Genero")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int>("QuantidadePagina")
                         .HasColumnType("int");
 
                     b.Property<string>("Titulo")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Autor")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
